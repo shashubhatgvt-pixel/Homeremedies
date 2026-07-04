@@ -1,0 +1,6 @@
+{
+  "name": "NCSC IKS Remedies Portal",
+  "description": "A modern platform preserving and promoting Indian traditional home remedies, first-aid, medicinal plants, and sustainability initiatives under Indian Knowledge Systems (IKS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
