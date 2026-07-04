@@ -1,0 +1,66 @@
+[
+  {
+    "id": "home_medicinal_garden",
+    "title": "Home Medicinal Garden (Griha Vatika)",
+    "description": "An initiative to establish a mini-ecosystem of healing herbs and plants in household balconies, verandas, or backyard patches. This ensures self-reliance for primary healthcare while cooling local microclimates.",
+    "steps": [
+      "Assess your space for sunlight and select suitable pots or raised beds. Use terracotta pots instead of plastic to allow root aeration.",
+      "Begin with basic, resilient species like Tulsi, Mint, Aloe Vera, and Lemongrass which grow exceptionally well in containers.",
+      "Prepare organic, nutrient-dense soil by mixing coco-peat, red soil, and organic cow-dung manure (or kitchen compost) in equal parts.",
+      "Water the plants using a drip or gentle spray method. Grow them organically without synthetic fertilizers."
+    ],
+    "benefits": [
+      "Ensures immediate access to clean, chemical-free ingredients for everyday home remedies.",
+      "Enhances household indoor air quality and attracts essential pollinators like honeybees.",
+      "Reduces your carbon footprint by replacing store-bought herbs with zero-mile home produce."
+    ]
+  },
+  {
+    "id": "save_native_plants",
+    "title": "Preservation of Native & Endangered Species",
+    "description": "Focuses on identifying, cultivating, and safeguarding indigenous botanical species. Native plants are evolutionary champions, fully adapted to local soils and rainfall patterns, requiring zero synthetic chemicals.",
+    "steps": [
+      "Contact local agricultural universities, traditional healers, or forest departments to identify native medicinal shrubs and trees.",
+      "Dedicate a section of your garden or community park to 'Sacred Grove' (Devrai) native species.",
+      "Collect seeds of native plants during their mature seasons and create 'seed balls' to disperse in depleted natural forest areas.",
+      "Organize community awareness drives to explain the threat of invasive weeds (like Lantana) taking over native habitats."
+    ],
+    "benefits": [
+      "Preserves regional biodiversity and prevents the extinction of critical medicinal species.",
+      "Saves immense water and soil nutrients, as native species have adapted to survive droughts.",
+      "Sustains the ecological balance of local micro-fauna including birds, butterflies, and microbes."
+    ]
+  },
+  {
+    "id": "responsible_harvesting",
+    "title": "Ethical & Responsible Harvesting (Samyak Chayan)",
+    "description": "Based on traditional forest-harvesting ethics, this initiative counters destructive commercial over-harvesting by defining guidelines that let the plant self-regenerate and flourish.",
+    "steps": [
+      "Never harvest the entire plant unless it is an annual. For perennial shrubs, harvest at most 30% of the foliage at any given time.",
+      "Harvest leaves and flowers early in the morning when moisture is high, and always leave the apical (growing) buds intact.",
+      "When harvesting roots or rhizomes (like ginger/turmeric), replant a portion of the lateral shoot immediately into the soil.",
+      "Offer gratitude and respect to the plant. Never harvest from diseased, polluted, or roadside specimens."
+    ],
+    "benefits": [
+      "Guarantees that wild populations of medicinal herbs can naturally reproduce and persist.",
+      "Prevents soil erosion that occurs when entire plants are pulled out in mass commercial harvesting.",
+      "Ensures the highest potency and concentration of active pharmaceutical ingredients in your harvest."
+    ]
+  },
+  {
+    "id": "composting_herbal_waste",
+    "title": "Composting Herbal & Kitchen Waste (Panchagavya-Urvara)",
+    "description": "An outstanding circular-economy practice where used tea leaves, boiled herbs, squeezed lemons, and organic waste are recycled back into ultra-rich compost, preventing organic landfill waste.",
+    "steps": [
+      "Set up a aerated composting bin in a shaded corner. Place dry leaves or shredded cardboard at the bottom for carbon structure.",
+      "Add boiled herbal remains, squeezed peels, raw vegetable scraps, and tea dregs daily.",
+      "Avoid adding oily, dairy-heavy, or salty cooked leftovers to keep the soil pH neutral and prevent bad odors.",
+      "Turn the pile once a week to introduce oxygen. Moisten it slightly if it feels completely dry. In 60 days, you will harvest 'Black Gold' compost."
+    ],
+    "benefits": [
+      "Completely eliminates household wet waste from ending up in polluting municipal landfills.",
+      "Produces free, premier organic food for your medicinal garden, complete with micro-nutrients.",
+      "Suppresses soil-borne plant diseases through beneficial bacterial and fungal networks."
+    ]
+  }
+]

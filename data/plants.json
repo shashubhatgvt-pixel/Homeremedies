@@ -1,0 +1,162 @@
+[
+  {
+    "id": "tulsi",
+    "scientificName": "Ocimum sanctum",
+    "englishName": "Holy Basil",
+    "localName": "Tulsi / Surasa (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Relieves respiratory disorders (cough, cold, asthma)",
+      "Reduces fever and acts as an immunomodulator",
+      "Reduces stress and cortisol levels",
+      "Antimicrobial properties protect oral and skin health"
+    ],
+    "partsUsed": ["Leaves", "Flowers", "Seeds"],
+    "growingMethod": "Requires well-draining soil and plenty of sunlight (6+ hours). Sown from seeds or propagated from cuttings. Water regularly but do not waterlog. Prune the top leaves to encourage a bushier structure.",
+    "sustainabilityTips": "Tulsi acts as an excellent biopesticide. Plant it companion-style alongside vegetables to naturally repel pests. Harvest leaves selectively from the top of the stems to promote continuous growth."
+  },
+  {
+    "id": "turmeric",
+    "scientificName": "Curcuma longa",
+    "englishName": "Turmeric",
+    "localName": "Haldi / Haridra (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Potent anti-inflammatory and antioxidant agent",
+      "Heals wounds, cuts, and minor burns",
+      "Improves digestion and aids liver detoxification",
+      "Relieves joint pain and symptoms of arthritis"
+    ],
+    "partsUsed": ["Rhizome (Underground stem)"],
+    "growingMethod": "Grown from rhizomes. Plant in light, nutrient-rich soil about 2 inches deep. Prefers warm, humid environments and partial shade. Requires 8-10 months to mature, indicated by yellowing and drying leaves.",
+    "sustainabilityTips": "Harvest only the outer lateral rhizomes (finger ginger) and leave the central parent rhizome in the soil to regenerate for the next season. This ensures zero waste and continuous supply."
+  },
+  {
+    "id": "ginger",
+    "scientificName": "Zingiber officinale",
+    "englishName": "Ginger",
+    "localName": "Adrak / Shunti (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Combats nausea, motion sickness, and morning sickness",
+      "Eases indigestion, bloating, and stomach cramps",
+      "Reduces muscle soreness and throat soreness",
+      "Aids in fighting respiratory infections"
+    ],
+    "partsUsed": ["Rhizome"],
+    "growingMethod": "Plant fresh rhizomes with growth buds facing up in moist, rich, loamy soil. Keep in partial shade and water consistently to keep the soil moist but not soggy. Harvest after leaves dry down.",
+    "sustainabilityTips": "Ginger can be grown in containers or grow bags made of eco-friendly jute, saving space in urban homesteads and reducing water usage through localized container irrigation."
+  },
+  {
+    "id": "neem",
+    "scientificName": "Azadirachta indica",
+    "englishName": "Neem / Margosa",
+    "localName": "Neem / Nimba (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Cleanses blood and detoxifies body organs",
+      "Treats persistent skin disorders like eczema and acne",
+      "Strong antifungal, antibacterial, and antiviral agent",
+      "Supports oral health and strengthens gums"
+    ],
+    "partsUsed": ["Leaves", "Bark", "Seeds", "Twigs"],
+    "growingMethod": "Highly resilient tree. Thrives in dry, hot climates and sandy-clay soils. Propagated from seed or sapling. Drought-tolerant once established and requires minimal maintenance.",
+    "sustainabilityTips": "Neem is the cornerstone of sustainable organic farming. Collect dry neem leaves to make organic mulch, or crush neem seeds to make neem cake powder—a highly effective organic fertilizer and pest repellent."
+  },
+  {
+    "id": "amla",
+    "scientificName": "Phyllanthus emblica",
+    "englishName": "Indian Gooseberry",
+    "localName": "Amla / Amalaki (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1543257580-7269da773bf5?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Exceptionally rich source of vitamin C and antioxidants",
+      "Boosts general immunity and cellular rejuvenation",
+      "Nourishes hair roots and prevents premature graying",
+      "Regulates blood sugar levels and supports digestion"
+    ],
+    "partsUsed": ["Fruit", "Leaves", "Seeds"],
+    "growingMethod": "Grown from sapling in deep loamy soil. Prefers full sun and warm conditions. Young trees need regular watering; mature trees are highly drought-hardy.",
+    "sustainabilityTips": "The amla tree has a long lifespan and absorbs substantial carbon dioxide. Cultivating amla protects soil from erosion due to its deep root systems, contributing to local watershed conservation."
+  },
+  {
+    "id": "aloe_vera",
+    "scientificName": "Aloe barbadensis miller",
+    "englishName": "Aloe Vera",
+    "localName": "Aloe Vera / Kumari (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Soothes sunburns, thermal burns, and skin irritations",
+      "Moisturizes skin and helps heal scars",
+      "Supports healthy digestion when consumed as raw juice",
+      "Relieves constipation and supports gut health"
+    ],
+    "partsUsed": ["Gel (from leaves)", "Latex"],
+    "growingMethod": "Succulent that thrives in dry soil and sunny conditions. Plant in sandy potting mix. Water deeply only when soil is completely dry. Produces pup plants which are easily split to propagate.",
+    "sustainabilityTips": "As a xerophytic plant, Aloe Vera requires very little water, making it perfect for water-scarce regions or low-impact greywater gardening. Harvest only outer, older leaves to allow the inner rosette to flourish."
+  },
+  {
+    "id": "mint",
+    "scientificName": "Mentha spicata",
+    "englishName": "Spearmint",
+    "localName": "Pudina / Putiha (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Relieves indigestion, flatulence, and irritable bowel",
+      "Cools body temperature and freshens breath",
+      "Alleviates tension headaches when applied topically",
+      "Inhalation of oil clears blocked nasal passages"
+    ],
+    "partsUsed": ["Leaves"],
+    "growingMethod": "Fast-growing herb that prefers damp soil and partial shade. Propagates rapidly from stem cuttings or runners. Can become invasive, so it is best grown in dedicated pots or restricted areas.",
+    "sustainabilityTips": "Mint is extremely resilient and easy to propagate. Grow it in pots on kitchen windowsills using composted organic kitchen waste as soil nourishment, eliminating the need for synthetic fertilizers."
+  },
+  {
+    "id": "garlic",
+    "scientificName": "Allium sativum",
+    "englishName": "Garlic",
+    "localName": "Lahsun / Lashuna (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Supports cardiovascular health and lowers high blood pressure",
+      "Reduces bad cholesterol (LDL) levels",
+      "Exhibits strong natural antibiotic and antiviral activities",
+      "Helps clear nasal and sinus congestion"
+    ],
+    "partsUsed": ["Bulb / Cloves"],
+    "growingMethod": "Plant individual cloves pointy-end-up in loose, well-draining soil in autumn or early spring. Space 4 inches apart. Requires cold treatment for bulb division. Harvest when lower leaves turn yellow-brown.",
+    "sustainabilityTips": "Garlic produces natural sulfur compounds that deter pests, making it one of the absolute best companion plants to grow near leafy greens, tomatoes, and roses, reducing the need for chemical insecticides."
+  },
+  {
+    "id": "clove",
+    "scientificName": "Syzygium aromaticum",
+    "englishName": "Clove",
+    "localName": "Laung / Devapushpa (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Instant relief for toothaches due to eugenol content",
+      "Improves digestion and enzymatic secretions",
+      "Alleviates cough, sore throat, and spasmodic asthma",
+      "Possesses top-tier antioxidant capability"
+    ],
+    "partsUsed": ["Unopened flower buds"],
+    "growingMethod": "Tropical evergreen tree. Requires high humidity, constant warm temperatures, and deep loamy soil. Propagated from seeds or cuttings. Requires several years to begin producing flowers.",
+    "sustainabilityTips": "Since cloves are dried flower buds, traditional harvesting is labor-intensive. Sustainable agroforestry practices combine clove trees with black pepper vines and shade-grown coffee, promoting rich bio-diversity."
+  },
+  {
+    "id": "ajwain",
+    "scientificName": "Trachyspermum ammi",
+    "englishName": "Carom Seeds / Bishop's Weed",
+    "localName": "Ajwain / Yavani (Sanskrit)",
+    "imageUrl": "https://images.unsplash.com/photo-1608797178974-15b35a61d121?auto=format&fit=crop&q=80&w=600",
+    "medicinalUses": [
+      "Provides rapid relief from gas, acidity, and colic",
+      "Relieves chronic cough, phlegm, and bronchial spasms",
+      "Possesses warming properties that stimulate sluggish digestion",
+      "Reduces localized swelling when used in hot poultices"
+    ],
+    "partsUsed": ["Fruits (commonly referred to as seeds)", "Leaves"],
+    "growingMethod": "Easy-to-grow annual herb. Thrives in moderate climates and alkaline, sandy-loam soils. Requires medium sunlight and careful watering. Harvest seed heads when they turn light brown.",
+    "sustainabilityTips": "Ajwain is highly drought-tolerant once established. Growing ajwain in dry garden margins saves precious irrigation water while attracting beneficial pollinating insects like bees to your garden."
+  }
+]

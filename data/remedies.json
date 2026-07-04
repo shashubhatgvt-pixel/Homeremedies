@@ -1,0 +1,315 @@
+[
+  {
+    "id": "golden_milk",
+    "title": "Golden Turmeric Milk (Haldi Doodh)",
+    "problemTreated": "Dry Cough, Sore Throat, and Low Immunity",
+    "description": "An ancient warming golden beverage revered in Indian households. It delivers high-potency immune support, targets deep tissue inflammation, and coats dry throat linings.",
+    "ingredients": [
+      "1 cup Pure Milk (or plant-based milk)",
+      "1/2 teaspoon organic Turmeric Powder",
+      "1/4 teaspoon freshly ground Black Pepper",
+      "1/2 teaspoon raw Honey"
+    ],
+    "alternativeIngredients": [
+      "Almond or Coconut Milk (for vegan or lactose-intolerant individuals)",
+      "Organic Jaggery (Gur) or rock sugar (Mishri) instead of honey"
+    ],
+    "preparation": [
+      "Pour the milk into a clean saucepan and heat it over medium flame.",
+      "Stir in the turmeric powder and freshly ground black pepper (black pepper increases curcumin absorption by 2000%).",
+      "Bring the mixture to a gentle boil, then reduce heat and simmer for 3 minutes.",
+      "Remove from flame and let it cool down to warm. Stir in honey just before drinking (never boil honey, as heated honey is toxic)."
+    ],
+    "benefits": [
+      "Accelerates throat cell recovery and subdues hacking coughs",
+      "Supplies raw antioxidants that enhance general body immunity",
+      "Promotes restful and rejuvenating sleep during sickness"
+    ],
+    "precautions": [
+      "Avoid boiling honey. Always mix it into warm or tepid liquid.",
+      "People suffering from active gallbladder stones should consult a physician before increasing turmeric intake."
+    ],
+    "relatedPlants": ["turmeric"]
+  },
+  {
+    "id": "tulsi_ginger_kadha",
+    "title": "Tulsi Ginger Decoction (Kadha)",
+    "problemTreated": "Common Cold, Runny Nose, and Mild Seasonal Fever",
+    "description": "A comforting warm herbal extract that promotes sweat, decongests the respiratory tract, and provides immediate relief from seasonal chills and lethargy.",
+    "ingredients": [
+      "10-12 fresh, washed Tulsi leaves",
+      "1 inch freshly grated Ginger rhizome",
+      "2 cups pure Water",
+      "2 whole black peppercorns, lightly crushed",
+      "1 teaspoon organic Jaggery or honey"
+    ],
+    "alternativeIngredients": [
+      "Dry ginger powder (Shunti) if fresh ginger is unavailable",
+      "A pinch of dried Tulsi powder"
+    ],
+    "preparation": [
+      "Bring 2 cups of water to a rolling boil in a pot.",
+      "Add the bruised Tulsi leaves, grated ginger, and crushed black peppercorns.",
+      "Turn the heat down to low, cover the pot, and let it simmer until the water reduces to 1 cup.",
+      "Strain the warm kadha into a mug and stir in your sweetener of choice. Drink slowly while hot."
+    ],
+    "benefits": [
+      "Dries up excess mucus and clears nasal cavities",
+      "Volatile oils in Tulsi and ginger relieve headaches and muscle pain",
+      "Induces sweating which gently cools down mild fever"
+    ],
+    "precautions": [
+      "Do not consume more than twice a day as ginger has an active warming effect on the stomach.",
+      "If fever persists above 101°F for more than 48 hours, seek medical attention."
+    ],
+    "relatedPlants": ["tulsi", "ginger"]
+  },
+  {
+    "id": "ajwain_digestive",
+    "title": "Ajwain-Ginger Water for Indigestion",
+    "problemTreated": "Flatulence, Stomach Bloating, Acidity, and Abdominal Colic",
+    "description": "A swift-acting warm carminative potion. The essential oil thymol in Ajwain relaxes the gut muscles, letting gas escape and kickstarting stagnant digestion.",
+    "ingredients": [
+      "1 teaspoon Ajwain (Carom) seeds",
+      "1/2 inch crushed fresh Ginger",
+      "1.5 cups pure Water",
+      "A tiny pinch of digestive Black Salt (Kala Namak)"
+    ],
+    "alternativeIngredients": [
+      "Cumin seeds (Jeera) or Fennel seeds (Saunf) as milder alternatives",
+      "Asafoetida (Hing) pinch dissolved in warm water"
+    ],
+    "preparation": [
+      "Place water, ajwain seeds, and crushed ginger into a pan.",
+      "Bring the water to a boil, then simmer on low heat for 5 minutes. The water will turn light golden.",
+      "Strain the tea into a glass while hot.",
+      "Stir in a pinch of black salt and sip warm after a heavy meal."
+    ],
+    "benefits": [
+      "Provides relief from gas bloating and heavy stomach sensation within 15 minutes",
+      "Stimulates gastric acid secretions, improving nutrient absorption",
+      "Calms acute abdominal muscle spasms (colic)"
+    ],
+    "precautions": [
+      "Do not consume in large quantities during hot summer months due to its heating nature.",
+      "Avoid using too much black salt if you have high blood pressure."
+    ],
+    "relatedPlants": ["ajwain", "ginger"]
+  },
+  {
+    "id": "aloe_cooling_gel",
+    "title": "Cooling Aloe Vera Burn Balm",
+    "problemTreated": "First-Degree Burns, Sunburn, and Skin Redness",
+    "description": "An instantly soothing organic salve. Fresh Aloe Vera gel forms a protective, breathable layer over damaged skin, maintaining hydration and ending the fiery stinging sensation.",
+    "ingredients": [
+      "2 tablespoons freshly harvested Aloe Vera gel",
+      "3 drops pure organic Rosewater",
+      "1/2 teaspoon cold-pressed Coconut Oil (optional)"
+    ],
+    "alternativeIngredients": [
+      "Pure Sandalwood powder paste with rosewater",
+      "Cool cucumber pulp"
+    ],
+    "preparation": [
+      "Harvest a mature Aloe leaf, wash it, and let it stand upright for 10 minutes to drain the yellow aloin latex (which can irritate skin).",
+      "Slice the leaf open and scoop out the clear, transparent gel with a sterile spoon.",
+      "Whisk the gel vigorously with rosewater and coconut oil until a smooth, cool emulsion forms.",
+      "Place the gel in the refrigerator for 5 minutes for a boosted cooling effect before application."
+    ],
+    "benefits": [
+      "Immediately cools the skin and subdues hot throbbing pain",
+      "Speeds up skin cellular repair and prevents blisters",
+      "Moisturizes dry, sun-damaged skin cells to prevent peeling"
+    ],
+    "precautions": [
+      "Do NOT apply fresh gel to deep, bleeding, or third-degree burns. Seek immediate emergency care.",
+      "Always ensure the yellow aloin liquid is completely drained before extracting gel."
+    ],
+    "relatedPlants": ["aloe_vera"]
+  },
+  {
+    "id": "neem_skin_bath",
+    "title": "Purifying Neem Bath",
+    "problemTreated": "Skin Rashes, Itching, Chickenpox Irritation, and Body Acne",
+    "description": "An organic disinfecting bath that cleanses the entire skin surface. Rich in azadirachtin, neem water instantly kills surface bacteria and fungus while relieving unbearable itching.",
+    "ingredients": [
+      "A large handful of fresh, washed Neem leaves",
+      "1 liter pure Water",
+      "1/2 teaspoon Turmeric Powder"
+    ],
+    "alternativeIngredients": [
+      "10 drops of pure Neem oil in a warm bath bucket",
+      "Dried Neem leaf powder wrapped in a muslin cloth"
+    ],
+    "preparation": [
+      "Place 1 liter of water in a deep pot and add the fresh neem leaves.",
+      "Boil the water until it reduces slightly and turns a deep, translucent emerald-green.",
+      "Turn off the heat, add the turmeric powder, and let the mixture steep for 10 minutes.",
+      "Strain this concentrated fluid and dilute it into a bucket of warm bathwater."
+    ],
+    "benefits": [
+      "Soothes severe dermal itching and calms allergic red rashes",
+      "Acts as a 100% natural, chemical-free body sanitizer",
+      "Heals body acne and prevents fungal sweat rashes"
+    ],
+    "precautions": [
+      "Do not get the concentrated neem water in your eyes, as it can cause temporary stinging.",
+      "Make sure the bathwater is warm, not hot, as hot water worsens itching."
+    ],
+    "relatedPlants": ["neem", "turmeric"]
+  },
+  {
+    "id": "clove_tooth_cure",
+    "title": "Direct Clove Remedy for Toothache",
+    "problemTreated": "Acute Toothache, Sore Swollen Gums, and Bad Breath",
+    "description": "An emergency dental analgesic. The active agent eugenol in cloves acts as a local anesthetic, numbing dental pain receptors while sanitizing the cavity.",
+    "ingredients": [
+      "1 whole dried Clove (Laung) with its bud head intact",
+      "1 drop pure Clove Oil",
+      "1/4 teaspoon organic Coconut Oil (for dilution)"
+    ],
+    "alternativeIngredients": [
+      "Crushed fresh garlic clove mixed with a pinch of rock salt",
+      "Warm concentrated salt-water mouth rinse"
+    ],
+    "preparation": [
+      "Place the whole dried clove directly on the aching cavity or swollen gum line.",
+      "Bite down gently to release the concentrated essential oil into the tooth.",
+      "Alternatively, mix 1 drop of pure clove oil with coconut oil, saturate a tiny cotton ball with it, and place it directly on the painful tooth."
+    ],
+    "benefits": [
+      "Bypasses dental nerves, numbing sharp localized toothache within minutes",
+      "Possesses powerful antimicrobial power that halts oral bacterial decay",
+      "Banishes bad breath and cleanses the local oral cavity"
+    ],
+    "precautions": [
+      "Never apply undiluted clove oil directly to sensitive cheeks or tongue, as it can cause mild chemical burns.",
+      "This is a temporary pain-relief measure; consult a dentist for structural dental issues."
+    ],
+    "relatedPlants": ["clove"]
+  },
+  {
+    "id": "amla_honey_tonic",
+    "title": "Immunity Boosting Amla Tonic",
+    "problemTreated": "Chronic Fatigue, Frequent Seasonal Infections, and Hair Thinning",
+    "description": "A nutrient-packed morning elixir. Raw Amla delivers massive amounts of stable Vitamin C which, paired with honey, absorbs instantly into the bloodstream.",
+    "ingredients": [
+      "1 fresh, green Amla fruit (Indian Gooseberry)",
+      "1 teaspoon pure raw Honey",
+      "A tiny pinch of Black Pepper powder (optional)"
+    ],
+    "alternativeIngredients": [
+      "1/2 teaspoon pure organic Amla powder mixed in warm water",
+      "Dry gooseberry pulp soaked overnight"
+    ],
+    "preparation": [
+      "Grate the fresh amla fruit, removing the hard inner seed.",
+      "Place the grated pulp into a clean muslin cloth or fine sieve and press hard to extract 1 tablespoon of fresh green juice.",
+      "In a small glass, combine the fresh amla juice with 1 teaspoon of raw honey and black pepper.",
+      "Consume this mixture on an empty stomach first thing in the morning."
+    ],
+    "benefits": [
+      "Supplies massive amounts of natural Vitamin C to supercharge white blood cells",
+      "Purifies blood and gives skin a radiant, healthy glow",
+      "Strengthens hair follicles and reduces premature graying"
+    ],
+    "precautions": [
+      "Do not consume cold drinks or ice cream for 30 minutes after taking this tonic.",
+      "Diabetic individuals should replace honey with warm water."
+    ],
+    "relatedPlants": ["amla"]
+  },
+  {
+    "id": "throat_glaze",
+    "title": "Sore Throat Honey-Ginger Glaze",
+    "problemTreated": "Tickly Dry Cough, Laryngitis, and Swallowing Pain",
+    "description": "A thick, syrupy throat glaze. It adheres to the sensitive, raw lining of the pharynx, soothing irritation and cutting off the tickling dry-cough reflex.",
+    "ingredients": [
+      "1 teaspoon fresh Ginger juice",
+      "1 teaspoon organic raw Honey",
+      "A small pinch of Turmeric Powder",
+      "A small pinch of Black Pepper"
+    ],
+    "alternativeIngredients": [
+      "Warm Ghee mixed with black pepper powder",
+      "Licorice root (Mulethi) powder tea"
+    ],
+    "preparation": [
+      "Grate fresh ginger and squeeze the pulp to obtain 1 teaspoon of pure juice.",
+      "Take a metal spoon, add the ginger juice, and warm it gently over a small candle or stovetop flame for just 5 seconds (do not boil).",
+      "Mix the warm ginger juice, raw honey, turmeric, and black pepper directly in the spoon until a thick glaze forms.",
+      "Lick this glaze slowly, letting it paint the back of your throat."
+    ],
+    "benefits": [
+      "Form a protective layer over inflamed vocal cords, restoring hoarse voice",
+      "Directly sanitizes the pharynx, eliminating throat microbes",
+      "Calms hyper-reactive cough reflexes within seconds"
+    ],
+    "precautions": [
+      "Do not drink any water or liquids for at least 20 minutes after taking this glaze to allow it to stay on the throat tissue.",
+      "Do not administer raw honey to infants under the age of one."
+    ],
+    "relatedPlants": ["ginger", "turmeric"]
+  },
+  {
+    "id": "garlic_pain_oil",
+    "title": "Warming Garlic Joint Oil",
+    "problemTreated": "Arthritic Knee Pain, Joint Stiffness, Backache, and Muscle Soreness",
+    "description": "A deep-penetrating thermal massage oil. Garlic's organic sulfur compounds, infused into pure mustard oil, create a powerful warming stimulant that eases stiff joints.",
+    "ingredients": [
+      "4-5 fat cloves of fresh Garlic",
+      "3 tablespoons cold-pressed Mustard Oil (or Sesame oil)",
+      "1/2 teaspoon Ajwain seeds (optional)"
+    ],
+    "alternativeIngredients": [
+      "Sesame oil infused with grated ginger and camphor",
+      "Eucalyptus oil diluted in coconut oil"
+    ],
+    "preparation": [
+      "Peel the garlic cloves and crush them lightly to release their juices.",
+      "In a small metal pan, heat the mustard oil on a low flame and add the crushed garlic and ajwain seeds.",
+      "Slowly heat the oil until the garlic cloves turn completely dark brown or charcoal-black.",
+      "Remove the oil from the heat, let it cool down to warm, and strain the oil into a glass bottle."
+    ],
+    "benefits": [
+      "Generates immediate warmth in deep muscle tissues, relieving joint pain",
+      "Improves blood circulation in stiff joints, restoring easy mobility",
+      "Relieves aching lower back muscles and shoulder cramps"
+    ],
+    "precautions": [
+      "Do NOT apply this warming oil over open cuts, scrapes, rashes, or bruised skin.",
+      "Ensure the oil has cooled to a comfortable warm temperature to prevent skin burns."
+    ],
+    "relatedPlants": ["garlic", "ajwain"]
+  },
+  {
+    "id": "mint_cool_tea",
+    "title": "Cooling Mint & Fennel Infusion",
+    "problemTreated": "Acid Reflux, Heartburn, Nausea, and Summer Heat Exhaustion",
+    "description": "An icy-cool digestive tea. The natural menthol in mint paired with the sweet compounds in fennel seeds relaxes the stomach lining and instantly cools acid irritation.",
+    "ingredients": [
+      "8-10 fresh, bruised Mint leaves",
+      "1 teaspoon Fennel seeds (Saunf)",
+      "2 cups pure Water"
+    ],
+    "alternativeIngredients": [
+      "Coriander seeds (Dhania) soaked overnight in water",
+      "Pure rose petal jam (Gulkand) dissolved in cold water"
+    ],
+    "preparation": [
+      "Boil 2 cups of water in a small kettle.",
+      "Add the fennel seeds and turn off the heat.",
+      "Immediately throw in the freshly bruised mint leaves and cover the kettle with a tight lid.",
+      "Let the tea steep for 10 minutes (do not boil the mint, as boiling evaporates its therapeutic menthol oil). Strain and drink cool."
+    ],
+    "benefits": [
+      "Extinguishes hot burning sensations in the stomach and esophagus",
+      "Relieves post-meal bloating and stops wave-like nausea",
+      "Cools down internal body heat during intense summer months"
+    ],
+    "precautions": [
+      "Drink this infusion warm or cool; never drink it boiling hot if treating active acid reflux."
+    ],
+    "relatedPlants": ["mint", "ajwain"]
+  }
+]

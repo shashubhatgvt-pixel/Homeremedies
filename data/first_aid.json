@@ -1,0 +1,122 @@
+[
+  {
+    "id": "minor_burn",
+    "topic": "Minor Burn (First-Degree)",
+    "description": "Superficial burns caused by brief contact with hot liquids, steam, utensils, or mild sunburns, resulting in redness and swelling without blistering.",
+    "steps": [
+      "Immediately run cool, clean water over the affected burn area for 10-15 minutes. Never use ice-cold water or ice cubes.",
+      "Gently pat the area dry with a clean, sterile cloth or organic cotton towel.",
+      "Apply fresh, pure Aloe Vera gel or a thin coat of pure coconut oil over the burn."
+    ],
+    "remedies": [
+      {
+        "title": "Fresh Aloe Vera Jelly",
+        "description": "Squeeze fresh gel directly from an Aloe leaf. Aloe contains aloecti-B, which stimulates immune healing and reduces painful inflammation."
+      },
+      {
+        "title": "Sandalwood & Rosewater Paste",
+        "description": "Mix genuine red or white sandalwood powder with pure rosewater. Sandalwood has elite cooling ('Seeta') properties that draw heat out of skin cells."
+      }
+    ],
+    "precautions": [
+      "Do NOT apply butter, flour, or toothpaste; these trap heat in skin tissues and can introduce harmful bacteria.",
+      "Do NOT pop any blisters if they begin to develop, as this exposes the raw skin underneath to infection."
+    ]
+  },
+  {
+    "id": "cuts",
+    "topic": "Minor Cuts & Scrapes",
+    "description": "Small abrasions, superficial cuts, or skin breaks caused by clean sharp edges, requiring rapid sterilization and clotting.",
+    "steps": [
+      "Wash your hands thoroughly with soap before touching the wound.",
+      "Clean the wound under gentle running tap water to wash away dirt and debris.",
+      "Apply mild pressure using a clean gauze or cotton pad to arrest bleeding."
+    ],
+    "remedies": [
+      {
+        "title": "Turmeric Antiseptic Powder",
+        "description": "Dust organic pure turmeric powder directly on the clean cut. Turmeric is a natural styptic that helps blood clot while instantly destroying microbes."
+      },
+      {
+        "title": "Marigold Leaf Juice",
+        "description": "Crush fresh clean marigold (Genda) leaves in your palm and squeeze the green juice onto the cut. It possesses amazing coagulant and skin-healing traits."
+      }
+    ],
+    "precautions": [
+      "Avoid rubbing the wound or wiping it vigorously, which can prolong bleeding and damage fine surrounding skin tissues.",
+      "If the cut is deep, spurts blood, or does not stop bleeding after 10 minutes of direct pressure, seek professional medical help."
+    ]
+  },
+  {
+    "id": "nose_bleeding",
+    "topic": "Nose Bleeding (Epistaxis)",
+    "description": "Bleeding from blood vessels in the anterior nose, common during hot, dry Indian summers or due to sudden nasal dryness.",
+    "steps": [
+      "Sit upright and lean your head slightly forward (NOT backward). Leaning back causes blood to run down the throat, causing nausea or choking.",
+      "Pinch the soft lower part of your nose just below the nasal bone using your thumb and index finger.",
+      "Breathe steadily through your mouth and maintain the pinch firmly for 5 to 10 continuous minutes."
+    ],
+    "remedies": [
+      {
+        "title": "Pomegranate Blossom Juice",
+        "description": "Instill 2 drops of fresh juice squeezed from pomegranate flowers (Dadima) into the bleeding nostril. Pomegranate juice is exceptionally astringent."
+      },
+      {
+        "title": "Cool Clay Vaporization",
+        "description": "Inhale the scent of clean, wet clay or earthenware (like a fresh terra-cotta kulhad sprinkled with water). This scent has an instantly soothing psychological and physiological cooling effect."
+      }
+    ],
+    "precautions": [
+      "Do NOT blow your nose, cough, or rub the nose for at least 2 hours after the bleeding stops to allow a stable clot to form.",
+      "Avoid strenuous physical activity or bending down immediately after a nosebleed."
+    ]
+  },
+  {
+    "id": "sprain",
+    "topic": "Joint Sprains & Muscle Strains",
+    "description": "Stretching or mild tearing of ligaments or muscle fibers, typically in the ankle, wrist, or knee, causing sharp pain and swelling.",
+    "steps": [
+      "Rest the injured joint and avoid putting any weight or pressure on it.",
+      "Apply a cold compress wrapped in a clean towel to the area for 15 minutes to reduce swelling.",
+      "Keep the sprained limb elevated on pillows above heart level."
+    ],
+    "remedies": [
+      {
+        "title": "Warm Turmeric-Salt Poultice (Lepa)",
+        "description": "Mix turmeric powder and coarse rock salt with a little mustard oil. Warm the paste slightly, apply it gently over the joint, and secure it with an organic cotton bandage overnight."
+      },
+      {
+        "title": "Sesame & Camphor Massage",
+        "description": "Warm some sesame oil with a pinch of edible camphor (Bhimseni Kapoor) and rub it over the surrounding muscle tissue to relieve soreness."
+      }
+    ],
+    "precautions": [
+      "Do NOT apply vigorous deep tissue massage directly over the freshly sprained joint, as this can increase internal tissue tearing.",
+      "Do NOT apply intense direct heat within the first 24 hours, as heat increases blood flow and swelling."
+    ]
+  },
+  {
+    "id": "insect_bite",
+    "topic": "Insect Bites & Bee Stings",
+    "description": "Localized skin reactions, itching, redness, and burning pain caused by ants, mosquitoes, bees, wasps, or spiders.",
+    "steps": [
+      "If stung by a bee, gently scrape the stinger off sideways using a flat card. Do NOT squeeze with tweezers as that injects more venom.",
+      "Wash the area thoroughly with soap and cool water.",
+      "Apply a soothing pack to neutralize acid or alkaline venom."
+    ],
+    "remedies": [
+      {
+        "title": "Basil Leaf Rub",
+        "description": "Crush 4-5 fresh Tulsi leaves and rub them directly onto the sting. Tulsi's natural oils neutralize toxins and relieve intense itching."
+      },
+      {
+        "title": "Baking Soda & Neem Water Paste",
+        "description": "Mix baking soda with concentrated neem water. The alkaline baking soda neutralizes bee acid, while neem sanitizes the puncture."
+      }
+    ],
+    "precautions": [
+      "Do NOT scratch the bite area, as this damages the skin barrier and easily introduces secondary bacterial skin infections.",
+      "Watch closely for signs of anaphylaxis (difficulty breathing, facial swelling, severe hives). If these occur, seek emergency medical attention."
+    ]
+  }
+]

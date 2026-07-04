@@ -1,0 +1,205 @@
+[
+  {
+    "id": "turmeric_powder",
+    "name": "Turmeric Powder",
+    "description": "Ground dried rhizome of Curcuma longa, a golden spice revered in Ayurveda for its healing and purifying properties.",
+    "benefits": [
+      "Extremely strong anti-inflammatory and antiseptic qualities",
+      "Acts as a powerful antioxidant that scavenges free radicals",
+      "Stimulates bile production, aiding fat digestion",
+      "Supports joint health and bone strength"
+    ],
+    "storage": "Store in an airtight glass jar in a cool, dark, and dry pantry. Exposure to direct sunlight degrades its active compound, curcumin.",
+    "alternativeIngredients": [
+      "Fresh grated turmeric rhizome",
+      "Dry ginger powder (for warming effect)"
+    ],
+    "usedIn": [
+      "Golden Turmeric Milk for Cough & Throat",
+      "Antiseptic Turmeric Paste for Wounds"
+    ]
+  },
+  {
+    "id": "honey",
+    "name": "Honey (Madhu)",
+    "description": "A natural sweet substance produced by honeybees. In Ayurveda, honey is considered an 'Anupana' (carrier) that enhances the efficacy of medicines.",
+    "benefits": [
+      "Natural demulcent that soothes throat irritation",
+      "Exhibits broad-spectrum antibacterial activity",
+      "Speeds up the healing process of burns and minor cuts",
+      "Boosts metabolism and supplies immediate energy"
+    ],
+    "storage": "Keep in a tightly closed glass container at room temperature. Pure raw honey does not spoil and may naturally crystallize; warm it gently in a water bath to liquefy.",
+    "alternativeIngredients": [
+      "Organic Jaggery (Gur)",
+      "Maple syrup (for vegan options, though therapeutic qualities differ)"
+    ],
+    "usedIn": [
+      "Golden Turmeric Milk for Cough & Throat",
+      "Tulsi Ginger Infusion for Cold",
+      "Sore Throat Honey Ginger Glaze"
+    ]
+  },
+  {
+    "id": "fresh_ginger",
+    "name": "Fresh Ginger (Adrak)",
+    "description": "The fresh, fiery rhizome of Zingiber officinale, widely used to ignite 'Agni' (the digestive fire) according to Indian traditional medicine.",
+    "benefits": [
+      "Relieves digestive stagnation, gas, and abdominal bloating",
+      "Highly effective in alleviating motion sickness, nausea, and morning sickness",
+      "Contains gingerols which act as natural pain relievers",
+      "Clears chest congestion and opens respiratory pathways"
+    ],
+    "storage": "Wrap in a damp paper towel or organic cotton cloth and store in the refrigerator vegetable drawer, or submerge in water in a jar inside the fridge.",
+    "alternativeIngredients": [
+      "Dry Ginger Powder (Sunthi)",
+      "Galangal rhizome"
+    ],
+    "usedIn": [
+      "Tulsi Ginger Infusion for Cold",
+      "Sore Throat Honey Ginger Glaze",
+      "Ajwain-Ginger Decoction for Indigestion"
+    ]
+  },
+  {
+    "id": "tulsi_leaves",
+    "name": "Tulsi Leaves (Holy Basil)",
+    "description": "Fresh, fragrant leaves of Ocimum sanctum, regarded as the 'Queen of Herbs' in India for its holistic balancing attributes.",
+    "benefits": [
+      "Enhances immune response against viral and bacterial attacks",
+      "Relieves bronchial spasms and eases dry coughs",
+      "Adapts the body to psychological and physical stress factors",
+      "Purifies blood and acts as a natural fever-reducer"
+    ],
+    "storage": "Best used fresh from the garden. For short-term storage, place stem cuttings in a glass of freshwater at room temperature, or wrap damp leaves in a reusable cotton wrap.",
+    "alternativeIngredients": [
+      "Dry Tulsi Powder",
+      "Sweet Basil leaves (milder therapeutic value)"
+    ],
+    "usedIn": [
+      "Tulsi Ginger Infusion for Cold",
+      "Immunity Boosting Herbal Tea (Kadha)"
+    ]
+  },
+  {
+    "id": "black_pepper",
+    "name": "Black Pepper (Maricha)",
+    "description": "Dried peppercorns of Piper nigrum, called 'Black Gold' historically. It significantly boosts the bioavailability of other nutrients (especially curcumin in turmeric).",
+    "benefits": [
+      "Enhances absorption of other herbal compounds like turmeric by up to 2000%",
+      "Acts as a decongestant by breaking up mucus",
+      "Stimulates taste buds and hydrochloric acid secretion in the stomach",
+      "Acts as an organic thermogenic agent to boost metabolism"
+    ],
+    "storage": "Store whole peppercorns in an airtight container and grind only when needed. Pre-ground pepper loses its volatile oils and therapeutic value rapidly.",
+    "alternativeIngredients": [
+      "Long Pepper (Pippali)",
+      "White peppercorns"
+    ],
+    "usedIn": [
+      "Golden Turmeric Milk for Cough & Throat",
+      "Immunity Boosting Herbal Tea (Kadha)"
+    ]
+  },
+  {
+    "id": "aloe_vera_gel",
+    "name": "Aloe Vera Gel",
+    "description": "The clear, jelly-like inner leaf parenchyma of Aloe barbadensis, famous for its cooling, soothing, and cellular-repair capabilities.",
+    "benefits": [
+      "Provides immediate cooling and pain relief on sunburns and thermal burns",
+      "Accelerates collagen synthesis and skin cell regeneration",
+      "Calms inflamed skin conditions like psoriasis and dry acne",
+      "Hydrates deep tissues without clogging pores"
+    ],
+    "storage": "Scoop fresh gel from a harvested leaf and use immediately. It can be stored in a clean glass jar in the refrigerator for up to 5 days without preservatives.",
+    "alternativeIngredients": [
+      "Pure Cucumber juice",
+      "Cold-pressed Coconut oil"
+    ],
+    "usedIn": [
+      "Cooling Aloe Vera Gel for Minor Burns",
+      "Hydrating Hair & Scalp Nourisher"
+    ]
+  },
+  {
+    "id": "neem_leaves",
+    "name": "Neem Leaves",
+    "description": "The extremely bitter leaves of Azadirachta indica, considered a supreme purifying and blood-cleansing herb.",
+    "benefits": [
+      "Cleanses localized bacterial, fungal, and viral infections from skin",
+      "Purifies blood of toxins, improving skin clarity and complexion",
+      "Supports liver and pancreatic function",
+      "Soothes severe itching, rashes, and inflammatory insect bites"
+    ],
+    "storage": "Wash leaves thoroughly, spread them in a single layer on a clean cotton sheet, and air-dry them completely in shade. Once crispy, store in a clean paper bag or glass jar.",
+    "alternativeIngredients": [
+      "Turmeric powder (for antiseptic uses)",
+      "Tea tree oil (diluted, for antimicrobial topical uses)"
+    ],
+    "usedIn": [
+      "Soothing Neem Bath for Rashes & Itching",
+      "Antifungal Neem & Turmeric Skin Pack"
+    ]
+  },
+  {
+    "id": "ajwain_seeds",
+    "name": "Ajwain Seeds (Carom Seeds)",
+    "description": "Small, oval-shaped seed-like fruits containing high thymol concentrations, giving them a distinct hot, thyme-like flavor profile.",
+    "benefits": [
+      "Relieves flatulence, gas pain, and acid reflux within minutes",
+      "Relieves stomach spasms and colic in infant children",
+      "Clears phlegm from respiratory tracts",
+      "Relieves aching joints when applied as warm compress"
+    ],
+    "storage": "Store in a dry, tight ceramic container away from moisture. Moisture will cause the seeds to mold and lose their aromatic thymol oils.",
+    "alternativeIngredients": [
+      "Cumin Seeds (Jeera)",
+      "Fennel Seeds (Saunf)"
+    ],
+    "usedIn": [
+      "Ajwain-Ginger Decoction for Indigestion",
+      "Warm Ajwain Compress for Joint Pain"
+    ]
+  },
+  {
+    "id": "ghee",
+    "name": "Cow Ghee (Clarified Butter)",
+    "description": "Pure clarified butterfat prepared by traditional churning of cultured butter (the Vedic Bilona method), highly valued for its lubricating properties.",
+    "benefits": [
+      "Nourishes deep body tissues, brain cells, and nerves",
+      "Acts as an ideal solvent for lipophilic herbs, enhancing absorption",
+      "Soothes dry mucosal linings of the throat and gut",
+      "Moisturizes skin and speeds wound healing"
+    ],
+    "storage": "Store in a clean, dry glass or metal container at room temperature. Use only a clean, dry spoon to scoop. It does not require refrigeration.",
+    "alternativeIngredients": [
+      "Cold-pressed Coconut oil (cooling alternative)",
+      "Sesame oil (warming alternative)"
+    ],
+    "usedIn": [
+      "Golden Turmeric Milk for Cough & Throat",
+      "Antiseptic Turmeric Paste for Wounds",
+      "Sore Throat Honey Ginger Glaze"
+    ]
+  },
+  {
+    "id": "clove_oil",
+    "name": "Clove Oil / Cloves",
+    "description": "Highly potent essential oil extracted from dried flower buds, or the whole spice itself. Packed with eugenol.",
+    "benefits": [
+      "Numbs local nerve endings, offering quick relief for dental pain",
+      "Combats bacteria associated with dental decay and bad breath",
+      "Warm, spicy oil relieves stomach gas",
+      "Stimulates local blood circulation"
+    ],
+    "storage": "Store in amber-colored dark glass bottles in a cool drawer. Essential oils are volatile and break down under UV light.",
+    "alternativeIngredients": [
+      "Whole cloves chewed slowly",
+      "Nutmeg oil (milder)"
+    ],
+    "usedIn": [
+      "Direct Clove Application for Toothache",
+      "Immunity Boosting Herbal Tea (Kadha)"
+    ]
+  }
+]

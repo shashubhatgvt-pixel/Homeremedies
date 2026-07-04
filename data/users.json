@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "username": "demo",
+    "password": "password123",
+    "name": "NCSC Scholar",
+    "email": "demo@ncsc.org.in"
+  },
+  {
+    "id": "2",
+    "username": "student",
+    "password": "ncsc2026",
+    "name": "Sustainability Enthusiast",
+    "email": "student@ncsc.org.in"
+  }
+]
